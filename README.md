@@ -17,7 +17,7 @@ Utilisation de l'AI :
 ---
 **RQ2** : Qui maintient les skills dans le temps (humains vs agents) ? 
 
-Realiser par Sylvain HUANG, notebook : "QR2.ipynb"
+Realiser par Sylvain HUANG, notebook : `MSR2027_GitSkills_RQ2.ipynb`
 
 Utilisation de l'IA : 
 - Code pour l'affichage des données et interprétation des données 
@@ -27,4 +27,8 @@ Utilisation de l'IA :
 ---
 **RQ3** : Les skills dupliqués d'un dépôt à l'autre sont-ils plus souvent abandonnés que les skills uniques ?
 
-`MSR2027_GitSkills-RQ3.ipynb`
+Réalisé par Nour ELHADJ MIMOUNE, notebook `MSR2027_GitSkills_RQ3.ipynb`
+
+Utilisation de l'IA :
+- Code pour l'affichage des données et interprétation des données 
+- Correction de la rédaction (orthographe et grammaire)
